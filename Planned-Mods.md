@@ -1,4 +1,4 @@
-**Definitve:**
+**Added with 1.2.2:**
 
 [MineTweaker](http://www.curse.com/mc-mods/minecraft/224029-minetweaker3)
 
