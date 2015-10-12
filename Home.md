@@ -1,20 +1,30 @@
-# **Welcome to the FTB-Resurection-Custom wiki!**
+# **Willkommen im FTB-Resurection-Custom Wiki!**
 
 ## Changelog:
 
 ### v1.2.2:
 
-[MineTweaker](http://www.curse.com/mc-mods/minecraft/224029-minetweaker3)
+**Hinzugefügt:**
 
-[Gravestones](http://gravestone.nightkosh.com/?page=about&sub_page=mobs)
+[AutoPackager](http://www.curse.com/mc-mods/minecraft/221457-autopackager) – Weil ich ihn haben will.
 
-[AutoPackager](http://www.curse.com/mc-mods/minecraft/221457-autopackager)
+[Gravestones](http://gravestone.nightkosh.com/?page=about&sub_page=mobs), RogueLike Dungeons – Mehr Spaß auf der Maps.
 
-[Thaumic NEI](http://www.curse.com/mc-mods/minecraft/226540-thaumic-nei)
+Agricraft – Schöne Wasserleitungen und Gentechnik.
 
-## Planned Mods:
+Bloodmagic, Thaumichorizons, [Thaumic NEI](http://www.curse.com/mc-mods/minecraft/226540-thaumic-nei) and Forbidden Magic – Mehr Magie > weniger Magie.
 
-### Candidates:
+**Entfernt werden:**
+
+EquivalentExchange – Weil es ein Arsch ist und immer Fehler schmeißt.
+
+**Serverseitig:**
+
+TickDynamic, Opis – Performance im Auge behalten.
+
+## Geplante Mods:
+
+### Kandidaten:
 
 [Progressive Automation](http://www.curse.com/mc-mods/minecraft/220606-progressive-automation-early-miner)
 
