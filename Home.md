@@ -38,3 +38,4 @@ TickDynamic, Opis – Performance im Auge behalten.
 
 [Draconic Evolution](http://www.curse.com/mc-mods/minecraft/223565-draconic-evolution)
 
+[OmniTools](http://ftb.gamepedia.com/OmniTools)
