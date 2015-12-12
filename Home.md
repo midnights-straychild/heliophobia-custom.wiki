@@ -34,8 +34,6 @@ TickDynamic, Opis – Performance im Auge behalten.
 
 [Compact Machines](http://www.curse.com/mc-mods/minecraft/224218-compact-machines)
 
-[Logistics Pipes](http://www.curse.com/mc-mods/minecraft/232838-logistics-pipes#t1:description)
-
 [Draconic Evolution](http://www.curse.com/mc-mods/minecraft/223565-draconic-evolution)
 
 [OmniTools](http://ftb.gamepedia.com/OmniTools)
