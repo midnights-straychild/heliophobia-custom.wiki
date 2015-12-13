@@ -2,6 +2,20 @@
 
 ## Changelog:
 
+### v1.2.3:
+
+**Hinzugefügt:**
+
+[Random Things](http://www.curse.com/mc-mods/minecraft/random-things)
+
+[Storage Drawers](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2198533-storage-drawers-v1-7-5-v2-1-9-updated-dec-10-15)
+
+[Garden Stuff](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2163513-garden-stuff-v-1-7-0-updated-dec-06-15)
+
+[GregsBlocks](http://www.cosc.canterbury.ac.nz/greg.ewing/minecraft/mods/GregsBlocks/#mozTocId4444)
+
+[Progressive Automation](http://www.curse.com/mc-mods/minecraft/220606-progressive-automation-early-miner)
+
 ### v1.2.2:
 
 **Hinzugefügt:**
@@ -21,20 +35,6 @@ EquivalentExchange – Weil es ein Arsch ist und immer Fehler schmeißt.
 **Serverseitig:**
 
 TickDynamic, Opis – Performance im Auge behalten.
-
-### v1.2.3:
-
-**Hinzugefügt:**
-
-[Random Things](http://www.curse.com/mc-mods/minecraft/random-things)
-
-[Storage Drawers](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2198533-storage-drawers-v1-7-5-v2-1-9-updated-dec-10-15)
-
-[Garden Stuff](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2163513-garden-stuff-v-1-7-0-updated-dec-06-15)
-
-[GregsBlocks](http://www.cosc.canterbury.ac.nz/greg.ewing/minecraft/mods/GregsBlocks/#mozTocId4444)
-
-[Progressive Automation](http://www.curse.com/mc-mods/minecraft/220606-progressive-automation-early-miner)
 
 ## Geplante Mods:
 
