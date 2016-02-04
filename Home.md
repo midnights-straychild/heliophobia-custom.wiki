@@ -69,7 +69,7 @@ EquivalentExchange – Weil es ein Arsch ist und immer Fehler schmeißt.
 
 TickDynamic, Opis – Performance im Auge behalten.
 
-## Geplante Mods:
+## Geplante Mods und Texturen:
 
 ### Kandidaten:
 
@@ -86,3 +86,19 @@ TickDynamic, Opis – Performance im Auge behalten.
 [Ingame Wiki](http://minecraft.curseforge.com/projects/in-game-wiki-mod)
 
 [Thaumic Exploration](http://www.curse.com/mc-mods/minecraft/230969-thaumic-exploration)
+
+[Witching Gadgets](http://minecraft.curseforge.com/projects/witching-gadgets)
+
+[Travellers Gear](http://minecraft.curseforge.com/projects/travellers-gear)
+
+[Ztones](http://www.curse.com/mc-mods/minecraft/224369-ztones)
+
+[Refined Relocation](http://minecraft.curseforge.com/projects/refined-relocation)
+
+[Mr. Crayfish's Furniture Mod](http://minecraft.curseforge.com/projects/mrcrayfish-furniture-mod)
+
+[MetaCycler](https://www.reddit.com/r/Minecraft/comments/2ohgnt/meta_data_cycler_mod/)
+
+**Textures:**
+
+[Halcyon Days](http://www.minecraftforum.net/forums/mapping-and-modding/resource-packs/1245215-32x-halcyon-days-resource-pack-1-1-1-7-x-support)
