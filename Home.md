@@ -51,3 +51,5 @@ TickDynamic, Opis – Performance im Auge behalten.
 [Botania](http://minecraft.curseforge.com/projects/botania)
 
 [Ingame Wiki](http://minecraft.curseforge.com/projects/in-game-wiki-mod)
+
+[Thaumic Exploration](http://www.curse.com/mc-mods/minecraft/230969-thaumic-exploration)
