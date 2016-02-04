@@ -2,6 +2,39 @@
 
 ## Changelog:
 
+### v1.3.0
+
+Move to Technic Launcher successful.
+
+Added some modes like Immersive Engineering and threw some unused/outdated/boring out. 
+
+**Added:**
+
+Open Computer
+Project Red
+Thaumic Energistics
+Extra Cells
+Immersive Engineering
+
+**Updated:**
+
+Forge
+Mekanism
+Applied Energistics
+Streams
+
+**Removed:**
+
+Blue Power
+Alternative Terrain Generation
+Custom Ore Gen
+Gregs Blocks
+Modular Power Suits
+MoVillages
+Obsidiplates
+Redstone Arsenal
+Steves Carts
+
 ### v1.2.3:
 
 **Hinzugefügt:**
