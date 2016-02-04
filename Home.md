@@ -43,3 +43,11 @@ TickDynamic, Opis – Performance im Auge behalten.
 [Compact Machines](http://www.curse.com/mc-mods/minecraft/224218-compact-machines)
 
 [Draconic Evolution](http://www.curse.com/mc-mods/minecraft/223565-draconic-evolution)
+
+[Enhanced Portals 3](http://minecraft.curseforge.com/projects/enhanced-portals-3)
+
+[Big Doors](http://minecraft.curseforge.com/projects/big-doors)
+
+[Botania](http://minecraft.curseforge.com/projects/botania)
+
+[Ingame Wiki](http://minecraft.curseforge.com/projects/in-game-wiki-mod)
