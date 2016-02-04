@@ -99,6 +99,24 @@ TickDynamic, Opis – Performance im Auge behalten.
 
 [MetaCycler](https://www.reddit.com/r/Minecraft/comments/2ohgnt/meta_data_cycler_mod/)
 
+[Super Crafting Frames](http://minecraft.curseforge.com/projects/super-crafting-frame)
+
+[TC Node Tracker](http://minecraft.curseforge.com/projects/thaumcraft-node-tracker)
+
+[FTB Lib](http://minecraft.curseforge.com/projects/ftblib)
+
+[FTB Utilities](http://minecraft.curseforge.com/projects/ftb-utilities)
+
+[Better FPS](http://minecraft.curseforge.com/mc-mods/229876)
+
+[Big Trees](http://minecraft.curseforge.com/projects/bigtrees)
+
+[Builder's Guides](http://minecraft.curseforge.com/projects/builders-guides)
+
+[Simple Dimensions](http://minecraft.curseforge.com/projects/simple-dimensions)
+
+[Dimensional Pockets](http://minecraft.curseforge.com/projects/dimensional-pockets)
+
 **Textures:**
 
 [Halcyon Days](http://www.minecraftforum.net/forums/mapping-and-modding/resource-packs/1245215-32x-halcyon-days-resource-pack-1-1-1-7-x-support)
