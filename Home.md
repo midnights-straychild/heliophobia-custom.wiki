@@ -6,7 +6,7 @@
 
 **Updated**
 
-* a lot
+* a metric fuck-ton
 
 **Added**
 
@@ -15,6 +15,14 @@
 * Project Red: Fabrication
 * Thaumic Exploration
 * Thermal Dynamics
+* Botania
+* BigDoors
+* ThaumCraft Nodetracker
+* FTB Utilities
+* FTB Lib
+* Refined Relocation
+* Practical Logistics
+* Draconic Evolution
 
 **Removed**
 
