@@ -357,6 +357,28 @@ TickDynamic, Opis – Performance im Auge behalten.
 
 [WR-CBE-1.4.1.9-universal](http://www.curse.com/mc-mods/minecraft/229314-wr-cbe-universal)
 
+[compactmachines-1.7.10-1.21](http://www.curse.com/mc-mods/minecraft/224218-compact-machines)
+
+[Botania r1.8-248](http://minecraft.curseforge.com/projects/botania)
+
+[BigDoors-1.8-1.2.0](http://www.curse.com/mc-mods/minecraft/232398-big-doors)
+
+[tcnodetracker-1.7.10-1.1.2](http://www.curse.com/mc-mods/minecraft/227328-thaumcraft-node-tracker)
+
+[SimpleDimensions-1.2](http://www.curse.com/mc-mods/minecraft/235444-simple-dimensions)
+
+[FTBUtilities-1.7.10-1.0.17.1](http://www.curse.com/mc-mods/minecraft/237102-ftb-utilities)
+
+[FTBLib-1.7.10-1.0.17.2](http://www.curse.com/mc-mods/minecraft/237167-ftblib)
+
+[RefinedRelocation-mc1.7.10-1.1.16](http://www.curse.com/mc-mods/minecraft/refined-relocation)
+
+[Practical-Logistics-1.7.10-0.1.0](http://www.curse.com/mc-mods/minecraft/240562-practical-logistics)
+
+[SonarCore-1.7.10-1.0.5](http://www.curse.com/mc-mods/minecraft/239418-sonar-core)
+
+[Draconic-Evolution-1.7.10-1.0.2-Snapshot_9](http://www.curse.com/mc-mods/minecraft/223565-draconic-evolution#t1:other-downloads)
+
 ** CLient-only **
 
 [forgeessentials-1.7.10-1.4.3.1021-client](http://www.curse.com/mc-mods/minecraft/235928-forge-essentials-client)
