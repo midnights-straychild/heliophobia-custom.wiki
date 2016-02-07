@@ -238,3 +238,5 @@ WR-CBE-1.4.1.9-universal
 ** CLient-only **
 
 [forgeessentials-1.7.10-1.4.3.1021-client](http://www.curse.com/mc-mods/minecraft/235928-forge-essentials-client)
+
+[OptiFine_HD_C1](https://optifine.net/home)
