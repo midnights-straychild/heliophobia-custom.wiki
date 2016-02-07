@@ -2,14 +2,14 @@
 
 ## Changelog:
 
-### 1.4.1
+### 1.4.1: The I-forgot-discord Update
 
 **Added**
 
 * Discord
 
 
-### 1.4.0
+### 1.4.0: The Shitload-of-Updates Update
 
 **Updated**
 
