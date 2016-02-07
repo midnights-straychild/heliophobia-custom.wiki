@@ -26,7 +26,8 @@
 
 **Removed**
 
-* Binnies Mod
+* Binnie's Mods
+* Gendustry
 
 ### v1.3.0
 
@@ -220,8 +221,6 @@ TickDynamic, Opis – Performance im Auge behalten.
 [funky-locomotion-1.7.10-beta-7](http://www.curse.com/mc-mods/minecraft/224190-funky-locomotion)
 
 [GardenStuff-1.7.0](http://www.curse.com/mc-mods/minecraft/225903-garden-stuff)
-
-[gendustry-1.6.3.132-mc1.7.10](http://minecraft.curseforge.com/projects/gendustry)
 
 [GraveStone-2.16.0](http://www.curse.com/mc-mods/minecraft/gravestone_mod)
 
