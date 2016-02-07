@@ -377,6 +377,8 @@ TickDynamic, Opis – Performance im Auge behalten.
 
 [SonarCore-1.7.10-1.0.5](http://www.curse.com/mc-mods/minecraft/239418-sonar-core)
 
+[BrandonsCore-1.0.0.10-bugfix](http://www.curse.com/mc-mods/minecraft/231382-brandons-core)
+
 [Draconic-Evolution-1.7.10-1.0.2-Snapshot_9](http://www.curse.com/mc-mods/minecraft/223565-draconic-evolution#t1:other-downloads)
 
 ** CLient-only **
