@@ -381,6 +381,8 @@ TickDynamic, Opis – Performance im Auge behalten.
 
 [Draconic-Evolution-1.7.10-1.0.2-Snapshot_9](http://www.curse.com/mc-mods/minecraft/223565-draconic-evolution#t1:other-downloads)
 
+[EnderCore-1.7.10-0.2.0.31_beta](http://www.curse.com/mc-mods/minecraft/231868-endercore)
+
 ** CLient-only **
 
 [forgeessentials-1.7.10-1.4.3.1021-client](http://www.curse.com/mc-mods/minecraft/235928-forge-essentials-client)
