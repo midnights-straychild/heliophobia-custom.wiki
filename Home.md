@@ -2,6 +2,24 @@
 
 ## Changelog:
 
+### 1.3.1
+
+**Updated**
+
+* a lot
+
+**Added**
+
+* CoFH Tweaks
+* MetaCycler
+* Project Red: Fabrication
+* Thaumic Exploration
+* Thermal Dynamics
+
+**Removed**
+
+* Binnies Mod
+
 ### v1.3.0
 
 Move to Technic Launcher successful.
@@ -10,30 +28,30 @@ Added some modes like Immersive Engineering and threw some unused/outdated/borin
 
 **Added:**
 
-Open Computer
-Project Red
-Thaumic Energistics
-Extra Cells
-Immersive Engineering
+* Open Computer
+* Project Red
+* Thaumic Energistics
+* Extra Cells
+* Immersive Engineering
 
 **Updated:**
 
-Forge
-Mekanism
-Applied Energistics
-Streams
+* Forge
+* Mekanism
+* Applied Energistics
+* Streams
 
 **Removed:**
 
-Blue Power
-Alternative Terrain Generation
-Custom Ore Gen
-Gregs Blocks
-Modular Power Suits
-MoVillages
-Obsidiplates
-Redstone Arsenal
-Steves Carts
+* Blue Power
+* Alternative Terrain Generation
+* Custom Ore Gen
+* Gregs Blocks
+* Modular Power Suits
+* MoVillages
+* Obsidiplates
+* Redstone Arsenal
+* Steves Carts
 
 ### v1.2.3:
 
