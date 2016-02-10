@@ -10,8 +10,6 @@
 
 [Ingame Wiki](http://minecraft.curseforge.com/projects/in-game-wiki-mod)
 
-[Witching Gadgets](http://minecraft.curseforge.com/projects/witching-gadgets)
-
 [Travellers Gear](http://minecraft.curseforge.com/projects/travellers-gear)
 
 [Ztones](http://www.curse.com/mc-mods/minecraft/224369-ztones)
@@ -27,6 +25,20 @@
 [Simple Dimensions](http://minecraft.curseforge.com/projects/simple-dimensions) (1.8.9)
 
 [Dimensional Pockets](http://minecraft.curseforge.com/projects/dimensional-pockets)
+
+**Thaumcraft Addons**
+
+[Thaumic Bases](http://www.curse.com/mc-mods/minecraft/232192-thaumic-bases)
+
+[Witching Gadgets](http://minecraft.curseforge.com/projects/witching-gadgets)
+
+[Gadomancy](http://www.curse.com/mc-mods/minecraft/237271-gadomancy)
+
+[Automagy](http://minecraft.curseforge.com/projects/automagy)
+
+[Magical Decorations](http://www.curse.com/mc-mods/minecraft/228839-magicaldecorations)
+
+[Thaumaturgical Knowledge](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2485826-thaumaturgical-knowledge-a-mod-focused-on) (Requires Permission)
 
 **Textures:**
 
