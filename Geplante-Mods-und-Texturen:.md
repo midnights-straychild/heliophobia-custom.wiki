@@ -1,5 +1,7 @@
 ### Kandidaten:
 
+[Better Foliage](http://minecraft.curseforge.com/projects/better-foliage)
+
 [MmmMmmMmmMmm](http://www.curse.com/mc-mods/minecraft/225738-mmmmmmmmmmmm)
 
 [Compact Machines](http://www.curse.com/mc-mods/minecraft/224218-compact-machines) (Integration problems)
