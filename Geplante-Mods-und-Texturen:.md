@@ -1,6 +1,8 @@
 ### Kandidaten:
 
-[Compact Machines](http://www.curse.com/mc-mods/minecraft/224218-compact-machines)
+[MmmMmmMmmMmm](http://www.curse.com/mc-mods/minecraft/225738-mmmmmmmmmmmm)
+
+[Compact Machines](http://www.curse.com/mc-mods/minecraft/224218-compact-machines) (Integration problems)
 
 [Enhanced Portals 3](http://minecraft.curseforge.com/projects/enhanced-portals-3)
 
