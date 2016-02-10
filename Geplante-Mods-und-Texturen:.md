@@ -28,11 +28,11 @@
 
 **Thaumcraft Addons**
 
-[Thaumic Bases](http://www.curse.com/mc-mods/minecraft/232192-thaumic-bases)
+[Thaumic Bases](http://www.curse.com/mc-mods/minecraft/232192-thaumic-bases) (More or less requires NoMoreRecipeConflict)
 
 [Witching Gadgets](http://minecraft.curseforge.com/projects/witching-gadgets)
 
-[Gadomancy](http://www.curse.com/mc-mods/minecraft/237271-gadomancy)
+[Gadomancy](http://www.curse.com/mc-mods/minecraft/237271-gadomancy) (Requires Notice)
 
 [Automagy](http://minecraft.curseforge.com/projects/automagy)
 
