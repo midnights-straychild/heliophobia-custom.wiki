@@ -238,7 +238,7 @@ _Bow down and praise our glorious benefactor, Azanor for his magnificent work!_
 
 [EnderCore-1.7.10-0.2.0.31_beta](http://www.curse.com/mc-mods/minecraft/231868-endercore)
 
-** CLient-only **
+**CLient-only**
 
 [forgeessentials-1.7.10-1.4.3.1021-client](http://www.curse.com/mc-mods/minecraft/235928-forge-essentials-client)
 
