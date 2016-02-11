@@ -178,7 +178,9 @@
 
 [Streams-0.1.5](http://www.curse.com/mc-mods/minecraft/229769-streams)
 
-[Thaumcraft-4.2.3.5](http://www.curse.com/mc-mods/minecraft/223628-thaumcraft)
+[Thaumcraft-4.2.3.5](http://www.curse.com/mc-mods/minecraft/223628-thaumcraft) [Forum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292130-thaumcraft-5-1-6-updated-2016-2-4)
+
+Bow down and praise our glorious benefactor, Azanor for his magnificent work!
 
 [thaumicenergistics-1.0.0.1](http://www.curse.com/mc-mods/minecraft/223666-thaumic-energistics)
 
