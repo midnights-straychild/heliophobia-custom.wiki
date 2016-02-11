@@ -116,6 +116,8 @@ Hier sind die Curse Seiten der Mods, sowie etwaige geforderte Befugnisse, aufgel
 
 [malisisdoors-1.9.4](http://www.curse.com/mc-mods/minecraft/223896-malisiscore)
 
+[mcdiscord-2.0.0](https://github.com/CannibalVox/McDiscord/releases)
+
 [Mekanism-8.1.8.258](http://aidancbrady.com/mekanism/)
 
 [MekanismGenerators-8.1.8.258](http://aidancbrady.com/mekanism/)
