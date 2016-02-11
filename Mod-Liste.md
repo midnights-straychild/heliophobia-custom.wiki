@@ -110,7 +110,7 @@
 
 [ModTweaker2-0.9.5](http://www.curse.com/mc-mods/minecraft/220954-modtweaker)
 
-[mystcraft-0.12.3.01](http://www.curse.com/mc-mods/minecraft/224599-mystcraft)
+[mystcraft-0.12.3.01](http://www.curse.com/mc-mods/minecraft/224599-mystcraft) (Forum)[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1276258-the-twilight-forest-v2-3-5-wrecking-block]
 
 [neiaddons-1.12.14.40](http://www.curse.com/mc-mods/minecraft/nei-addons)
 
@@ -158,7 +158,7 @@
 
 [QmunityLib-0.1.114-universal](http://www.curse.com/mc-mods/minecraft/224785-qmunitylib)
 
-[Railcraft-9.8.0.0](http://www.curse.com/mc-mods/minecraft/railcraft)
+[Railcraft-9.8.0.0](http://www.curse.com/mc-mods/minecraft/railcraft) [Railcraft Blog](http://railcraft.info/) [Railcraft Wiki](http://railcraft.info/wiki) [Railcraft License](http://railcraft.info/wiki/info:license)
 
 [RandomThings-2.2.4](http://www.curse.com/mc-mods/minecraft/random-things)
 
