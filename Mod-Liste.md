@@ -110,7 +110,7 @@
 
 [ModTweaker2-0.9.5](http://www.curse.com/mc-mods/minecraft/220954-modtweaker)
 
-[mystcraft-0.12.3.01](http://www.curse.com/mc-mods/minecraft/224599-mystcraft) (Forum)[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1276258-the-twilight-forest-v2-3-5-wrecking-block]
+[mystcraft-0.12.3.01](http://www.curse.com/mc-mods/minecraft/224599-mystcraft) [Forum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1276258-the-twilight-forest-v2-3-5-wrecking-block)
 
 [neiaddons-1.12.14.40](http://www.curse.com/mc-mods/minecraft/nei-addons)
 
@@ -180,7 +180,7 @@
 
 [Thaumcraft-4.2.3.5](http://www.curse.com/mc-mods/minecraft/223628-thaumcraft) [Forum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292130-thaumcraft-5-1-6-updated-2016-2-4)
 
-Bow down and praise our glorious benefactor, Azanor for his magnificent work!
+_Bow down and praise our glorious benefactor, Azanor for his magnificent work!_
 
 [thaumicenergistics-1.0.0.1](http://www.curse.com/mc-mods/minecraft/223666-thaumic-energistics)
 
