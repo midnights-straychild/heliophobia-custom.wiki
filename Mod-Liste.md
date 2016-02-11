@@ -1,3 +1,5 @@
+Hier sind die Curse Seiten der Mods, sowie etwaige geforderte Befugnisse, aufgelistet.
+
 (Stand 1.4.0)
 
 [AdvancedSolarPanel-3.5.1](http://forum.industrial-craft.net/index.php?page=Thread&threadID=3291)
