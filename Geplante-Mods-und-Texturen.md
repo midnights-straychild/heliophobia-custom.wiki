@@ -26,6 +26,8 @@
 
 [Dimensional Pockets](http://minecraft.curseforge.com/projects/dimensional-pockets)
 
+[Magic Bees](http://www.curse.com/mc-mods/minecraft/magic-bees)
+
 **Thaumcraft Addons**
 
 [Thaumic Bases](http://www.curse.com/mc-mods/minecraft/232192-thaumic-bases) (More or less requires NoMoreRecipeConflict)
