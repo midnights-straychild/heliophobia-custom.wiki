@@ -46,6 +46,8 @@
 
 [Thaumaturgical Knowledge](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2485826-thaumaturgical-knowledge-a-mod-focused-on) (Requires Permission)
 
+[Technomancy](http://mods.curse.com/mc-mods/minecraft/229912-technomancy) (potential disable/restrict dynamos and generators)
+
 **Textures:**
 
 [Halcyon Days](http://www.minecraftforum.net/forums/mapping-and-modding/resource-packs/1245215-32x-halcyon-days-resource-pack-1-1-1-7-x-support)
