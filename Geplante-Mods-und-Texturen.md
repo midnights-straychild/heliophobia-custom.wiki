@@ -34,7 +34,7 @@
 
 [PSI](http://psi.vazkii.us/index.php)
 
-[Bits and Chisels](http://minecraft.curseforge.com/projects/chisels-bits/images)
+[Chisels and Bits](http://minecraft.curseforge.com/projects/chisels-bits/images)
 
 **Thaumcraft Addons**
 
