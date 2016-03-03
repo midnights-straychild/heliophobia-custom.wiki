@@ -34,6 +34,8 @@
 
 [PSI](http://psi.vazkii.us/index.php)
 
+[Bits and Chisels](http://minecraft.curseforge.com/projects/chisels-bits/images)
+
 **Thaumcraft Addons**
 
 [Thaumic Bases](http://www.curse.com/mc-mods/minecraft/232192-thaumic-bases) (More or less requires NoMoreRecipeConflict)
