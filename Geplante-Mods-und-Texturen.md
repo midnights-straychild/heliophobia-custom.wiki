@@ -32,6 +32,8 @@
 
 [Magic Bees](http://www.curse.com/mc-mods/minecraft/magic-bees)
 
+[PSI](http://psi.vazkii.us/index.php)
+
 **Thaumcraft Addons**
 
 [Thaumic Bases](http://www.curse.com/mc-mods/minecraft/232192-thaumic-bases) (More or less requires NoMoreRecipeConflict)
